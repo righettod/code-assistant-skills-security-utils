@@ -111,6 +111,17 @@ https://github.com/righettod/code-assistant-skills-security-utils/tree/main/.cla
 </skill>
 <skill>
 <name>
+secure-json-parsing
+</name>
+<description>
+Generate secure JSON parsing code. Enforces secure parsing of JSON content. Invoke when writing any JSON parsing related code.
+</description>
+<location>
+https://github.com/righettod/code-assistant-skills-security-utils/tree/main/.claude/skills/secure-json-parsing/SKILL.md
+</location>
+</skill>
+<skill>
+<name>
 secure-image-validation
 </name>
 <description>
