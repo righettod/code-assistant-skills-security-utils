@@ -166,5 +166,5 @@ Before finalizing generated code, verify:
 - [Image Payload Creating/Injecting tools from GitHub](https://github.com/sighook/pixload).
 - [Embed a payload inside a PNG file tools from GitHub](https://github.com/Maldev-Academy/EmbedPayloadInPng).
 - [File Upload Cheat Sheet from OWASP](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html).
-- [Uncontrolled Resource Consumption (CWE-400) from MITRE](https://cwe.mitre.org/data/definitions/400.html).
 - [Decompression Bomb vulnerability details from Snyk](https://security.snyk.io/vuln/SNYK-PYTHON-PILLOW-1080635).
+- [Allocation of Resources Without Limits or Throttling (CWE-770) from MITRE](https://cwe.mitre.org/data/definitions/770.html).
